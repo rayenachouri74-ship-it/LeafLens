@@ -68,4 +68,3 @@ test set here is not the original authors' test set.
 - `predict.py` - predict one photo, EN/FR
 - `test_leaflens.py` - tests
 - `results/` - logs, confusion matrices, histories
-- `demo.html` - simple demo page
